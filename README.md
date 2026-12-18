@@ -74,7 +74,7 @@ Everything runs on your machine and binds only to loopback addresses. Nothing is
 
 - **macOS 13 Ventura or newer** (Apple silicon and Intel), or **Windows 10 or 11** (x64 and Arm64). AU plug-ins are macOS-only.
 - Ableton Live 11 or newer (tested target: Live 12)
-- Node.js 26.15.1+
+- Node.js 20+ (not 26.0.0 through 26.15.0)
 - Max for Live (optional — only for the OmniHost device)
 
 Full documentation — component descriptions, Live setup, the complete MCP tool reference, troubleshooting, and uninstall — lives in [HELP.md](HELP.md).

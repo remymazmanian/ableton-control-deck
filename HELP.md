@@ -40,7 +40,7 @@ It is not a remote-control surface or a cloud service. It can load a User Librar
 |---|---|
 | macOS | 13 Ventura or newer (Apple silicon and Intel) |
 | Ableton Live | 11 or newer (tested target: Live 12). Arrangement MIDI clip creation needs 12.1.10 or newer and fails clearly on older versions. |
-| Node.js | 26.15.1 or newer |
+| Node.js | 20 or newer, except 26.0.0 through 26.15.0 (upgrade those to 26.15.1 or newer) |
 | Max for Live | optional — only for the OmniHost device |
 | Xcode Command Line Tools | optional — only for the native wrapper app |
 
