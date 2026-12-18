@@ -4,6 +4,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Security
+
+- The macOS and Windows installers bundle Node.js 26.15.1 instead of 26.13.0, which fixes CVE-2026-143945. `engines` now requires Node.js 26.15.1 or newer, and setup stops with a message on older versions.
+
 The bridge secret now lives per machine, outside the install and outside Live's User Library (which is often synced): Application Support on macOS, `%LOCALAPPDATA%` on Windows. Setup moves an existing `data/bridge-token` there unchanged, and the remote script no longer has the secret written into it. After updating, run setup and restart Live.
 
 In Live 12.4.16 the Arrangement builder passed: Intro, Drop, and Outro built at bar 101 from scenes found by name and index, the Drop's 12 beats filled with one whole 8-beat drum copy and a 4-beat tail, the keys sitting out the Drop and returning shortened to 4 beats for the Outro, three named locators, and refusal to build over the clips just placed.
