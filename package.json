@@ -31,7 +31,7 @@
     "build:win": "zsh installer/windows/build-win.sh"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=20 <26 || >=26.15.1"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.17.0",
